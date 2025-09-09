@@ -1,0 +1,57 @@
+# Site settings
+title: "I-Pro Solutions - IP Consulting & Business Setup Services"
+description: "Leading IP consulting firm in Mumbai. Trademark Registration, Patent Services, Copyright Protection & Business Setup in India. Free Trademark Audit Available."
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "https://yourusername.github.io" # Update with your GitHub Pages URL
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+# Plugins
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - README.md
+
+# Site data
+company:
+  name: "I Pro Solutions"
+  tagline: "PROTECTING INNOVATION, EMPOWERING BUSINESSES"
+  email: "help@iprosolutions.co.in"
+  phone: "+91 93240 90425"
+  address: "102, Ahmed Manor, Mazgaon, Mumbai - 10, Maharashtra, India"
+  
+# Analytics
+google_analytics: "G-B4HT08G5HD"
+microsoft_clarity: "t2eydn7c3u"
+
+# Social links
+social:
+  linkedin: "https://www.linkedin.com/company/i-pro-solutions/"
+  facebook: "https://www.facebook.com/iprosolutionss"
+  whatsapp: "https://wa.me/919324090425"
+
+# Team members
+team:
+  - name: "Vinay Sharma"
+    role: "Founder - Marketing"
+    description: "Expertise in marketing strategy and business development. Leads client acquisition and growth initiatives."
+  - name: "Tanu Rathore"
+    role: "Founder - Operations"
+    description: "Specializes in operations management and client relations. Ensures smooth service delivery and client satisfaction."
+  - name: "Tejas Admane"
+    role: "Founder - Legal & Finance"
+    description: "Handles legal affairs and financial management. Ensures compliance and legal accuracy in all services."
